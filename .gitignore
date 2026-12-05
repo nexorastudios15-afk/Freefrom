@@ -1,0 +1,21 @@
+# Android Gitignore
+.gradle/
+.kotlin/
+.idea/
+build/
+app/build/
+local.properties
+*.iml
+
+# Text files / dumps
+*.txt
+*.log
+
+# Backup & Scratch files
+*.bak*
+*.fix_backup
+*.old
+*.tmp
+
+# Ignore temporary graphify AST cache files, but keep graphify-out knowledge graph reports & indices
+graphify-out/cache/
